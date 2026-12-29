@@ -105,3 +105,7 @@ user-idle = { version = "0.6", default-features = false, features = ["dbus"] }  
 # The feature adds no crates, so Cargo.lock and the offline Flatpak sources are
 # unchanged.
 tauri = { version = "2", features = ["tray-icon", "image-png", "test"] }
+
+# RUSTSEC-2024-0429, see vendor/glib/BACKPORT.md
+[patch.crates-io]
+glib = { path = "vendor/glib" }
